@@ -1,0 +1,5 @@
+Durante el desarrollo de esta actividad práctica de la Semana 7, logré comprender la importancia que tienen las API dentro del desarrollo
+web moderno. El uso de métodos HTTP como GET y POST me permitió ver con claridad cómo fluyen los datos entre el cliente y el servidor
+. Diseñar este sistema enfocado en la veeduría ciudadana me ayuda a entender cómo la programación puede solucionar problemas reales
+de una comunidad, permitiendo organizar la información de manera clara, responsable y transparente. Sin duda, este ejercicio refuerza
+mis bases en Node.js y Express para futuros proyectos.

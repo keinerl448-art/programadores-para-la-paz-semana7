@@ -1,0 +1,7 @@
+Ejemplo 1:
+Tipo: Alumbrado Público
+Descripción: Lámpara de la esquina de la carrera 5 dañada desde hace dos semanas.
+
+Ejemplo 2:
+Tipo: Recolección de Basura
+Descripción: Acumulación de residuos en el parque central afectando la zona infantil.

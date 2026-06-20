@@ -1,0 +1,12 @@
+Prueba de rutas de la API de Veeduría:
+
+1. POST http://localhost:3000/reportes
+Cuerpo enviado (JSON):
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Hueco en la vía principal del barrio"
+}
+Respuesta recibida: 200 OK - Reporte registrado.
+
+2. GET http://localhost:3000/reportes
+Respuesta recibida: Lista con el reporte agregado correctamente.
